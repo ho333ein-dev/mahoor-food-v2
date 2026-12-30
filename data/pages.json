@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "about",
+    "title": "A trading house from the Roof of Iran.",
+    "titleAr": "بيت تجارة من سقف إيران.",
+    "excerpt": "Mahoor Food is an Iranian food trading and export company based in Shahrekord, Chaharmahal & Bakhtiari — presenting the produce of Iran’s farms, orchards and waters to international buyers.",
+    "excerptAr": "ماهور فود شركة إيرانية لتجارة وتصدير المواد الغذائية مقرّها شهركرد في تشهارمحال وبختياري — تقدّم منتجات مزارع إيران وبساتينها ومياهها إلى المشترين الدوليين.",
+    "heroImage": "/assets/images/atmosphere/hero_desktop_v2.webp",
+    "body": [
+      "Mahoor Food works from Chaharmahal & Bakhtiari, the mountainous province Iranians call Bam-e Iran — the Roof of Iran. From this base, the company sources and exports five divisions: fisheries and caviar, dried fruits and nuts, saffron and specialities, canned and processed foods, and juices and nectars.",
+      "The company’s model is built on knowing the origin of what it sells. Salmon and trout are raised in the cold spring water of the province; figs come from Estahban; saffron from Qain; pistachios and almonds from Iranian orchards; and the processed range draws on Iranian fruit, vegetables and pantry traditions.",
+      "Our export team works in English, Arabic, Russian and Turkish, and supports importers, distributors, food-service buyers and private-label brands from first enquiry through to shipment documentation. We do not sell a generic catalogue: each quotation is assembled around the buyer’s market, specification, packing and destination.",
+      "The website presents the range in five divisions, with a dedicated page for every product, a catalogue library, and a request-for-quotation workflow that lets buyers collect several lines into a single enquiry."
+    ],
+    "bodyAr": [
+      "تعمل ماهور فود من تشهارمحال وبختياري، المحافظة الجبلية التي يسمّيها الإيرانيون بام إيران — سقف إيران. ومن هذا المقر تُورّد وتُصدّر الشركة خمس مجموعات: الثروة البحرية والكافيار، والفواكه المجففة والمكسرات، والزعفران والمنتجات الخاصة، والأغذية المعلبة والمصنّعة، والعصائر والرحيق.",
+      "يقوم نموذج الشركة على معرفة مصدر ما تبيعه. فالسالمون والقزلآلا يُربَّيان في مياه الينابيع الباردة في المحافظة؛ والتين يأتي من أستهبان؛ والزعفران من قائن؛ والفستق واللوز من البساتين الإيرانية؛ والمجموعة المصنّعة تعتمد على الفواكه والخضروات والتقاليد الإيرانية.",
+      "يعمل فريق التصدير بالإنجليزية والعربية والروسية والتركية، ويدعم المستوردين والموزّعين ومشتري خدمات الطعام وأصحاب العلامات الخاصة من أول استفسار حتى وثائق الشحن. نحن لا نبيع كتالوجاً عاماً: بل يُبنى كل عرض سعر حول سوق المشتري ومواصفاته وتعبئته ومقصده.",
+      "يعرض الموقع المجموعة في خمسة أقسام، مع صفحة مستقلة لكل منتج، ومكتبة كتالوجات، ومسار طلب عرض سعر يتيح للمشتري جمع عدة منتجات في استفسار واحد."
+    ]
+  },
+  {
+    "slug": "services",
+    "title": "Export services, assembled around your order.",
+    "titleAr": "خدمات التصدير، مُهيّأة حول طلبك.",
+    "excerpt": "Sourcing, consolidation, documentation and cold-chain coordination — the work between a confirmed quotation and a shipment that arrives as specified.",
+    "excerptAr": "التوريد والتجميع والوثائق وتنسيق سلسلة التبريد — العمل بين عرض السعر المؤكّد والشحنة التي تصل وفق المواصفات.",
+    "heroImage": "/assets/images/atmosphere/division_fisheries_caviar_v2.webp",
+    "body": [
+      "Mahoor Food operates as an export desk, not a single-product trader. A buyer can combine frozen seafood, dried fruit, saffron and pantry lines into one consolidated order, with one point of contact and one document set.",
+      "Sourcing and consolidation. We match each line to a producer or packing partner that can meet the agreed specification, then bring the lines together for inspection, labelling and loading. Where a product is not a good fit for the destination or the quantity, we say so before the quotation is confirmed.",
+      "Documentation. Commercial invoice, packing list, certificate of origin, health and test documents where available, and the shipping instructions your customs broker needs are assembled for each shipment. Document requirements are confirmed against your destination before production starts.",
+      "Cold chain and logistics. Frozen and chilled lines are booked with reefer equipment and temperature-controlled handling; ambient lines are packed for the transit time and climate of the destination. We work with the freight forwarder of your choice or help you appoint one.",
+      "Private label and multilingual support. White-label and custom-label options are available across the range. Our export managers cover English, Arabic, Russian and Turkish, so specification questions are handled in the language of your buying team."
+    ],
+    "bodyAr": [
+      "تعمل ماهور فود كمكتب تصدير وليس تاجر منتج واحد. يمكن للمشتري أن يجمع الأسماك المجمّدة والفواكه المجففة والزعفران ومنتجات المؤن في طلب واحد مُجمَّع، بنقطة تواصل واحدة ومجموعة وثائق واحدة.",
+      "التوريد والتجميع. نطابق كل منتج مع منتج أو شريك تعبئة قادر على تحقيق المواصفة المتفق عليها، ثم نجمع المنتجات للفحص والملصقات والتحميل. وحين لا يكون المنتج مناسباً للسوق أو الكمية، نوضّح ذلك قبل تأكيد عرض السعر.",
+      "الوثائق. تُجهَّز لكل شحنة الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ ووثائق الصحة والاختبار حيث تتوفر، وتعليمات الشحن التي يحتاجها المخلّص الجمركي. وتُثبَّت متطلبات الوثائق حسب بلد المقصد قبل بدء الإنتاج.",
+      "سلسلة التبريد واللوجستيات. تُحجز المنتجات المجمّدة والمبرّدة بمعدات تبريد ومناولة مضبوطة الحرارة؛ وتُعبَّأ المنتجات الجافة لمدة النقل ومناخ المقصد. نعمل مع وكيل الشحن الذي تختاره أو نساعدك في تعيينه.",
+      "العلامة الخاصة والدعم متعدد اللغات. تتوفر خيارات الملصق الأبيض والملصق الخاص عبر المجموعة. ويغطي مديرو التصدير الإنجليزية والعربية والروسية والتركية، فتُعالَج أسئلة المواصفات بلغة فريق الشراء لديك."
+    ]
+  },
+  {
+    "slug": "private-label",
+    "title": "Your brand, our origin.",
+    "titleAr": "علامتك، ومصدرنا.",
+    "excerpt": "White-label and custom-label programmes across fisheries, dried fruits, saffron, pantry lines and juices — specified around your market, pack and label.",
+    "excerptAr": "برامج الملصق الأبيض والملصق الخاص عبر الأسماك والفواكه المجففة والزعفران ومنتجات المؤن والعصائر — وفق سوقك وعبوتك وملصقك.",
+    "heroImage": "/assets/images/atmosphere/oem_private_label_v2.webp",
+    "body": [
+      "Mahoor Food offers white-label and custom-label options for importers, distributors and retail brands. You bring the brand and the market; we bring the origin, the product and the packing route.",
+      "The programme covers frozen fish and shrimp, caviar and sturgeon, dried fruits and nuts, saffron, pickles and pastes, compotes, honey, biscuits and juices. The label can carry your brand name, your language and your artwork, subject to the labelling rules of the destination market.",
+      "A private-label brief starts with five decisions: product and grade, pack format and fill weight, label artwork, destination market, and order quantity. Once those are clear, we confirm the product specification sheet, the packing proposal and the documents that can be supplied for the order.",
+      "We do not invent certifications or export claims. If a certificate, test report or origin statement is needed for your market, we tell you what is available for that product and lot, and what is not."
+    ],
+    "bodyAr": [
+      "تقدّم ماهور فود خيارات الملصق الأبيض والملصق الخاص للمستوردين والموزّعين وعلامات التجزئة. أنت تقدّم العلامة والسوق؛ ونحن نقدّم المصدر والمنتج ومسار التعبئة.",
+      "تشمل البرنامج الأسماك والروبيان المجمّدة، والكافيار والحفش، والفواكه المجففة والمكسرات، والزعفران، والمخللات والمعاجين، والكمبوت، والعسل، والبسكويت، والعصائر. ويمكن أن يحمل الملصق اسم علامتك ولغتك وتصميمك، وفق قواعد الملصقات في السوق المستهدفة.",
+      "يبدأ موجز العلامة الخاصة بخمسة قرارات: المنتج والدرجة، وشكل العبوة ووزن التعبئة، وتصميم الملصق، والسوق المستهدفة، وكمية الطلب. وبعد وضوحها نؤكّد ورقة مواصفات المنتج ومقترح التعبئة والوثائق التي يمكن توفيرها للطلب.",
+      "نحن لا نخترع شهادات أو ادعاءات تصدير. وإذا كانت هناك حاجة إلى شهادة أو تقرير اختبار أو بيان منشأ لسوقك، نوضّح ما هو متاح لهذا المنتج والدفعة وما هو غير متاح."
+    ]
+  },
+  {
+    "slug": "quality",
+    "title": "Quality is a chain of evidence.",
+    "titleAr": "الجودة سلسلة من الأدلة.",
+    "excerpt": "From the farm and the fishing water to the label and the loading door, we work with product-specific specifications and documents — never with generic claims.",
+    "excerptAr": "من المزرعة ومياه الصيد إلى الملصق وباب التحميل، نعمل بمواصفات ووثائق خاصة بكل منتج — لا بادعاءات عامة.",
+    "heroImage": "/assets/images/atmosphere/division_dried_fruits_nuts_v2.webp",
+    "body": [
+      "Quality at Mahoor Food is handled as documentation and verification, not as a slogan. Each product line has a specification sheet covering the parameters that matter for that product: grade, size, moisture, cut, packing medium or glaze, as applicable.",
+      "For seafood, the critical controls are the origin of the fish or shrimp, the cold chain, the cut and the glaze. For dried fruit and nuts, they are moisture, sorting, foreign-matter control and shelf life. For saffron, they are stigma presentation and laboratory colour readings. For pantry lines, they are the recipe, process, fill weight and labelling.",
+      "Certificates and test reports are product- and market-specific. Rather than displaying a wall of generic logos, we share the documents that actually exist for the product and lot you are buying, and we tell you clearly when a document is not available.",
+      "Every shipment is assembled with the commercial invoice, packing list, certificate of origin and the shipping documents required for the destination. Where a health or test certificate is needed, it is confirmed before production begins."
+    ],
+    "bodyAr": [
+      "تُدار الجودة في ماهور فود كوثائق وتحقق، لا كشعار. لكل خط منتج ورقة مواصفات تغطي المعايير المهمة لذلك المنتج: الدرجة، الحجم، الرطوبة، التقطيع، وسط التعبئة أو التزجيج، حسب الحالة.",
+      "في المنتجات البحرية، الضوابط الأساسية هي مصدر السمك أو الروبيان، وسلسلة التبريد، والتقطيع، والتزجيج. وفي الفواكه المجففة والمكسرات: الرطوبة والفرز وضبط الشوائب والصلاحية. وفي الزعفران: شكل الخيوط وقراءات اللون المخبرية. وفي منتجات المؤن: الوصفة والعملية ووزن التعبئة والملصق.",
+      "الشهادات وتقارير الاختبار خاصة بكل منتج وسوق. وبدلاً من عرض جدار من الشعارات العامة، نشارك الوثائق الموجودة فعلاً للمنتج والدفعة التي تشتريها، ونوضّح بصراحة عندما لا تتوفر وثيقة ما.",
+      "تُجمَّع كل شحنة مع الفاتورة التجارية وقائمة التعبئة وشهادة المنشأ ووثائق الشحن المطلوبة للمقصد. وحيث تُطلب شهادة صحية أو تقرير اختبار، يُثبَّت ذلك قبل بدء الإنتاج."
+    ]
+  },
+  {
+    "slug": "catalogues",
+    "title": "Two catalogues. One origin.",
+    "titleAr": "كتالوجان. مصدر واحد.",
+    "excerpt": "Explore the official Mahoor Food catalogue library: the fisheries and caviar collection, and the dried fruits, saffron and agricultural products collection.",
+    "excerptAr": "استكشف مكتبة كتالوجات ماهور فود الرسمية: مجموعة الثروة البحرية والكافيار، ومجموعة الفواكه المجففة والزعفران والمنتجات الزراعية.",
+    "heroImage": "/assets/images/atmosphere/division_saffron_speciality_v2.webp",
+    "body": [
+      "The official Mahoor Food catalogues are the fullest expression of the range. The fisheries catalogue covers salmon, trout, seabass, shrimp, caviar and sturgeon; the agricultural catalogue covers saffron, barberry, pistachios, figs, apricots and freeze-dried fruit.",
+      "Both catalogues are available as interactive flipbooks. Use them to explore the full presentation, then use this website for product-level pages, specifications and a consolidated quotation request."
+    ],
+    "bodyAr": [
+      "الكتالوجان الرسميان لماهور فود هما التعبير الأكمل عن المجموعة. يغطي كتالوج الثروة البحرية السالمون والقزلآلا والسي باس والروبيان والكافيار والحفش؛ ويغطي الكتالوج الزراعي الزعفران والزركش والفستق والتين والمشمش والفواكه المجففة بالتجميد.",
+      "يتوفر الكتالوجان ككتابين تفاعليين. استخدمهما لاستكشاف العرض الكامل، ثم استخدم هذا الموقع لصفحات المنتجات والمواصفات وطلب عرض السعر المُجمَّع."
+    ]
+  }
+]
+
