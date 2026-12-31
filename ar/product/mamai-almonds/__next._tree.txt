@@ -1,0 +1,7 @@
+:HL["/mahoor-food-v2/_next/static/chunks/36ugbz58x0mtp.css","style"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"mamai-almonds","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"product","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"ar","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(site-ar)","h":96,"c":"$Q2"}]]
+0:{"b":"cf2NsnR_p-JQ8wISCc-HH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

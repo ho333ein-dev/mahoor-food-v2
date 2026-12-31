@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /uploads
+
+Host: https://ho333ein-dev.github.io/mahoor-food-v2
+Sitemap: https://ho333ein-dev.github.io/mahoor-food-v2/sitemap.xml
