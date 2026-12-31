@@ -1,5 +1,5 @@
 import { CatalogPage } from '@/components/pages/CatalogPage';
-import { getProducts } from '@/lib/data';
+import { getProducts } from '@/lib/public-data';
 import { buildMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';

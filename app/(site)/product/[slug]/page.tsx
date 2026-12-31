@@ -1,5 +1,5 @@
 import { ProductPage } from '@/components/pages/ProductPage';
-import { getProductBySlug, getProducts, getRelatedProducts } from '@/lib/data';
+import { getProductBySlug, getProducts, getRelatedProducts } from '@/lib/public-data';
 import { buildMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 export const dynamic = 'force-dynamic';

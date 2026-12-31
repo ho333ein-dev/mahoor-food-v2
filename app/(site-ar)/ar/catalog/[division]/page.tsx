@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { DivisionPage } from '@/components/pages/DivisionPage';
-import { getProductsByDivision } from '@/lib/data';
+import { getProductsByDivision } from '@/lib/public-data';
 import { divisionBySlug, DIVISIONS } from '@/data/divisions';
 import { buildMetadata } from '@/lib/seo';
 export const dynamic = 'force-dynamic';

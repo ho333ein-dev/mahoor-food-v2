@@ -842,3 +842,5 @@ html { overflow-x: clip; }
 @media (max-width: 760px) { .related-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 420px) { .related-grid { grid-template-columns: 1fr; } }
 
+
+@media (max-width: 760px) { .hero-scroll { display: none !important; } }

@@ -1,5 +1,5 @@
 import { ContentPage } from '@/components/pages/ContentPage';
-import { getPage } from '@/lib/data';
+import { getPage } from '@/lib/public-data';
 import { buildMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 export const dynamic = 'force-dynamic';

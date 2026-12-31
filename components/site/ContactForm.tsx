@@ -6,6 +6,7 @@ import { getDict, type Locale } from '@/lib/i18n';
 
 export function ContactForm({ locale }: { locale: Locale }) {
   const d = getDict(locale);
+  const staticDemo = process.env.NEXT_PUBLIC_STATIC_DEMO === '1';
   const [form, setForm] = useState({ name: '', email: '', company: '', country: '', subject: '', message: '', consent: false });
   const [error, setError] = useState('');
   const [done, setDone] = useState(false);
@@ -18,6 +19,12 @@ export function ContactForm({ locale }: { locale: Locale }) {
     if (!form.name.trim() || !form.email.trim() || !form.message.trim()) { setError(d.labels.errorRequired); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) { setError(locale === 'ar' ? 'يرجى إدخال بريد إلكتروني صحيح.' : 'Please enter a valid email.'); return; }
     if (!form.consent) { setError(locale === 'ar' ? 'يرجى الموافقة على سياسة الخصوصية.' : 'Please accept the Privacy Policy.'); return; }
+    if (staticDemo) {
+      const body = ['Name: ' + form.name, 'Email: ' + form.email, form.company ? 'Company: ' + form.company : '', form.country ? 'Country: ' + form.country : '', '', form.message].filter(Boolean).join('\n');
+      window.location.href = `mailto:info@mahoorfood.com?subject=${encodeURIComponent(form.subject || 'Website enquiry — ' + form.name)}&body=${encodeURIComponent(body)}`;
+      setDone(true);
+      return;
+    }
     setSending(true);
     try {
       const res = await fetch('/api/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(form) });
@@ -36,7 +43,7 @@ export function ContactForm({ locale }: { locale: Locale }) {
       <div className="form-success" role="status">
         <div className="tick"><Check size={22} /></div>
         <h2>{d.labels.contactSuccessTitle}</h2>
-        <p>{d.labels.contactSuccessBody}</p>
+        <p>{staticDemo ? (locale === 'ar' ? 'فتحنا رسالة بريد إلكتروني مهيأة إلى info@mahoorfood.com. أرسلها لإكمال التواصل.' : 'We opened a pre-filled email to info@mahoorfood.com. Send it to complete your message.') : d.labels.contactSuccessBody}</p>
       </div>
     );
   }

@@ -1,5 +1,5 @@
 import { HomePage } from '@/components/site/HomePage';
-import { getFeaturedProducts, getInsights } from '@/lib/data';
+import { getFeaturedProducts, getInsights } from '@/lib/public-data';
 import { organizationJsonLd, buildMetadata } from '@/lib/seo';
 import { JsonLd } from '@/components/site/SiteChrome';
 import { getDict } from '@/lib/i18n';

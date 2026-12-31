@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { DivisionPage } from '@/components/pages/DivisionPage';
-import { getProducts, getProductsByDivision } from '@/lib/data';
+import { getProducts, getProductsByDivision } from '@/lib/public-data';
 import { divisionBySlug, DIVISIONS } from '@/data/divisions';
 import { buildMetadata } from '@/lib/seo';
 

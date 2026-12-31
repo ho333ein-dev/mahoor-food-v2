@@ -23,6 +23,7 @@ const emptyForm: FormState = { company: '', contactName: '', email: '', phone: '
 
 export function RfqClient({ locale }: { locale: Locale }) {
   const d = getDict(locale);
+  const staticDemo = process.env.NEXT_PUBLIC_STATIC_DEMO === '1';
   const { lines, ready, update, remove, clear, count } = useRfq();
   const [form, setForm] = useState<FormState>(emptyForm);
   const [error, setError] = useState('');
@@ -39,6 +40,24 @@ export function RfqClient({ locale }: { locale: Locale }) {
     if (!form.contactName.trim() || !form.email.trim() || !form.country.trim()) { setError(d.labels.errorRequired); return; }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email)) { setError(locale === 'ar' ? 'يرجى إدخال بريد إلكتروني صحيح.' : 'Please enter a valid business email.'); return; }
     if (!form.consent) { setError(locale === 'ar' ? 'يرجى الموافقة على استخدام بياناتك للرد على هذا الاستفسار.' : 'Please agree to the use of your details to answer this enquiry.'); return; }
+    if (staticDemo) {
+      const itemText = lines.map((l, i) => `${i + 1}. ${l.name} — Qty: ${l.quantity}${l.packaging ? ` — Packing: ${l.packaging}` : ''}${l.notes ? ` — Notes: ${l.notes}` : ''}`).join('\n');
+      const body = [
+        'Request for quotation', '',
+        'Buyer: ' + [form.company, form.contactName].filter(Boolean).join(' / '),
+        'Email: ' + form.email,
+        form.phone ? 'Phone: ' + form.phone : '',
+        'Destination: ' + [form.country, form.destinationPort].filter(Boolean).join(' -> '),
+        form.incoterm ? 'Incoterm: ' + form.incoterm : '',
+        '', 'Products:', itemText,
+        '', form.message ? 'Message: ' + form.message : '',
+      ].filter(Boolean).join('\n');
+      const subject = `RFQ — ${form.company || form.contactName} — ${lines.length} product(s)`;
+      window.location.href = `mailto:info@mahoorfood.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      setRef('STATIC');
+      setSubmitting(false);
+      return;
+    }
     setSubmitting(true);
     try {
       const res = await fetch('/api/rfq', {
@@ -61,9 +80,9 @@ export function RfqClient({ locale }: { locale: Locale }) {
     return (
       <div className="form-success" role="status">
         <div className="tick"><Check size={22} /></div>
-        <h2>{d.labels.rfqSuccessTitle}</h2>
-        <p>{d.labels.rfqSuccessBody.replace('{ref}', ref)}</p>
-        <div className="ref">{ref}</div>
+        <h2>{ref === 'STATIC' ? (locale === 'ar' ? 'طلبك جاهز في بريدك' : 'Your request is ready in your email app') : d.labels.rfqSuccessTitle}</h2>
+        <p>{ref === 'STATIC' ? (locale === 'ar' ? 'فتحنا رسالة بريد إلكتروني مهيأة إلى info@mahoorfood.com. أرسلها لإكمال الطلب.' : 'We opened a pre-filled email to info@mahoorfood.com. Send it to complete your request.') : d.labels.rfqSuccessBody.replace('{ref}', ref)}</p>
+        {ref !== 'STATIC' && <div className="ref">{ref}</div>}
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 26 }}>
           <Link href={localePath(locale, '/catalog')} className="btn btn-ink">{d.actions.continueShopping}</Link>
           <a href="mailto:info@mahoorfood.com" className="btn btn-outline">{d.home.contactLine.replace('Prefer to write directly? ', '')}</a>

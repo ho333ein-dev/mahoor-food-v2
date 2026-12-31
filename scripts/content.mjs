@@ -701,10 +701,12 @@ export function buildProduct(p) {
   const quality = o.quality || 'Product specification sheet and available origin/health documents are shared with each quotation.';
   const ar = arFamily[p.family] || arFamily['Canned & Preserved'];
   const nameAr = p.nameAr;
+  const toArr = (v) => (Array.isArray(v) ? v : String(v || '').split(/[،,]/).map((x) => x.trim()).filter(Boolean));
   const shortAr = o.shortAr || `${nameAr} من مجموعة ماهور فود — ${p.familyAr}.`;
-  const bodyAr = o.bodyAr || `يُقدَّم ${nameAr} ضمن مجموعة ${p.familyAr} لدى ماهور فود للتجارة الدولية. ${ar.body}`;
-  const formsAr = o.formsAr || ar.forms;
-  const applicationsAr = o.applicationsAr || ar.apps;
+  const bodyArRaw = o.bodyAr || `يُقدَّم ${nameAr} ضمن مجموعة ${p.familyAr} لدى ماهور فود للتجارة الدولية. ${ar.body}`;
+  const bodyAr = Array.isArray(bodyArRaw) ? bodyArRaw : [bodyArRaw];
+  const formsAr = toArr(o.formsAr || ar.forms);
+  const applicationsAr = toArr(o.applicationsAr || ar.apps);
   const packagingAr = o.packagingAr || ar.packaging;
   const originArMap = {
     'Qain, South Khorasan, Iran': 'قائن، خراسان الجنوبية، إيران',

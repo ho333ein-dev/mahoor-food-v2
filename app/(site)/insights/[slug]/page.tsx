@@ -1,5 +1,5 @@
 import { InsightPage } from '@/components/pages/InsightsPage';
-import { getInsightBySlug, getInsights } from '@/lib/data';
+import { getInsightBySlug, getInsights } from '@/lib/public-data';
 import { buildMetadata } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 export const dynamic = 'force-dynamic';

@@ -1,5 +1,6 @@
+export const dynamic = 'force-static';
 import type { MetadataRoute } from 'next';
-import { getProducts, getInsights } from '@/lib/data';
+import { getProducts, getInsights } from '@/lib/public-data';
 import { DIVISIONS } from '@/data/divisions';
 import { SITE_URL } from '@/lib/seo';
 
@@ -27,3 +28,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
   return entries;
 }
+
